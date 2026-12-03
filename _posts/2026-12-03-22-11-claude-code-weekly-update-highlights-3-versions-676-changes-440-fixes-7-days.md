@@ -187,4 +187,3 @@ If you noticed any updates I missed, feel free to share them in the comments. An
     </div>
 </body>
 </html>
----
