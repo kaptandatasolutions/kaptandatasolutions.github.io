@@ -67,8 +67,7 @@ make clean  # Unix
 Navigation définie dans `_config.yml` sous `navbar-links`:
 - About Us → `about_us.md`
 - Contact → `contact.md`
-- Submit Project → `submit-project.md`
-- Streamlit Demo → lien externe vers le portfolio
+- K.D.S APP's → lien externe vers le portfolio (étoiles scintillantes, voir `_includes/nav.html` + `custom.css`)
 
 Pages racine importantes:
 - `index.html`: Page d'accueil avec liste des articles paginée

@@ -29,6 +29,16 @@
               {%- endfor %}
             </div>
           </li>
+        {% elsif link[1] contains 'kaptan-data-solutions.app' %}
+          <li class="nav-item">
+            <a class="nav-link kds-sparkle-link" href="{{ link[1] }}" target="_blank" rel="noopener">
+              <span class="kds-sparkle-text">{{ link[0] }}</span>
+              <span class="kds-star kds-star-1" aria-hidden="true">✦</span>
+              <span class="kds-star kds-star-2" aria-hidden="true">✧</span>
+              <span class="kds-star kds-star-3" aria-hidden="true">✦</span>
+              <span class="kds-star kds-star-4" aria-hidden="true">✧</span>
+            </a>
+          </li>
         {% else %}
           <li class="nav-item">
             <a class="nav-link" data-i18n="{{ link[0] | slugify }}" href="{{ link[1] | relative_url }}">{{ link[0] }}</a>

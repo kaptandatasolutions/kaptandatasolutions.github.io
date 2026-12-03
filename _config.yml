@@ -27,7 +27,6 @@ baseurl: ""
 
 navbar-links:
   "About Us": "about_us"
-  "Submit Project": "submit-project"
     
   #Kap10 - Last Tech News :
     #- 2025-05-18: "https://kaptandatasolutions.github.io/2025-05-18-KAP-TEN-LAST-TECH-NEWS/"
@@ -71,7 +70,7 @@ navbar-links:
   #   - Winston-Lutz 2D & 3D: "https://kaptandatasolutions.github.io/2024-10-06-Winston-lutz-2D-and-3D"
   #   - Image Test Generator: "https://kaptandatasolutions.github.io/2024-10-06-Image-generator-Pylinac-Module"
     
-  Streamlit Demo 🚀: "https://kaptan-data-solutions.app/"
+  "K.D.S APP's": "https://kaptan-data-solutions.app/"
 
 ################
 # --- Logo --- #

@@ -426,3 +426,63 @@ ul.posts-list.view-compact .blog-tags span {
     gap: 1.5rem;
   }
 }
+
+/* ========================================
+   NAVBAR - K.D.S APP'S SPARKLE LINK
+   ======================================== */
+
+.navbar-custom .nav-link.kds-sparkle-link {
+  position: relative;
+  display: inline-block;
+  padding-left: 1.1rem;
+  padding-right: 1.1rem;
+}
+
+.kds-sparkle-text {
+  background: linear-gradient(90deg, #ffffff 0%, #ffe9ff 35%, #fff6b3 50%, #ffe9ff 65%, #ffffff 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: kds-shimmer 3s linear infinite;
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.35);
+}
+
+.kds-star {
+  position: absolute;
+  pointer-events: none;
+  color: #fff6b3;
+  line-height: 1;
+  text-shadow: 0 0 4px #fff, 0 0 8px #f549f4;
+  opacity: 0;
+  transform: scale(0.3) rotate(0deg);
+  animation: kds-twinkle 2.4s ease-in-out infinite;
+}
+
+.kds-star-1 { top: 2px;    left: 2px;   font-size: 0.75rem; animation-delay: 0s; }
+.kds-star-2 { top: 0;      right: 4px;  font-size: 0.6rem;  animation-delay: 0.6s; }
+.kds-star-3 { bottom: 4px; right: 0;    font-size: 0.7rem;  animation-delay: 1.2s; }
+.kds-star-4 { bottom: 2px; left: 30%;   font-size: 0.55rem; animation-delay: 1.8s; }
+
+.kds-sparkle-link:hover .kds-star { animation-duration: 1.2s; }
+
+@keyframes kds-twinkle {
+  0%, 100% { opacity: 0;   transform: scale(0.3) rotate(0deg); }
+  50%      { opacity: 1;   transform: scale(1.1) rotate(90deg); }
+}
+
+@keyframes kds-shimmer {
+  to { background-position: -200% center; }
+}
+
+/* Navbar réduite (fond blanc au scroll) : garder le texte lisible */
+.navbar-custom.top-nav-short .kds-sparkle-text,
+.navbar-custom.top-nav-short-permanent .kds-sparkle-text {
+  background-image: linear-gradient(90deg, #966dd5 0%, #cd23dc 50%, #966dd5 100%);
+  text-shadow: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kds-star, .kds-sparkle-text { animation: none; }
+  .kds-star { opacity: 0.8; transform: none; }
+}
