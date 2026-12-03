@@ -3,13 +3,13 @@ layout: post
 title: Physics-Informed Machine Learning for VMAT MLC and Gantry Error Prediction
 subtitle: How domain knowledge and feature engineering reduce prediction errors by 30%
 cover-img: /assets/img/crag_chatbot_local_spc_agent_cover1.png
-thumbnail-img: /assets/img/physicist_presenting_on_ml_for_vmat_errors.png
-share-img: /assets/img/physicist_presenting_on_ml_for_vmat_errors.png
+thumbnail-img: /assets/img/physicist_presenting_on_ml_for_vmat_errors-1.png
+share-img: /assets/img/physicist_presenting_on_ml_for_vmat_errors-1.png
 tags: [medical physics, machine learning, VMAT, feature engineering, MLC error, gantry error]
 author: Kayhan Kaptan - Medical Physics, Quality Control, Data Science and Automation
 ---
 
-[![](/assets/img/physicist_presenting_on_ml_for_vmat_errors.png)](https://www.youtube.com/channel/UCWkX7E-ImVbf0O3ocAW51wg)
+[![](/assets/img/physicist_presenting_on_ml_for_vmat_errors-1.png)](https://www.youtube.com/channel/UCWkX7E-ImVbf0O3ocAW51wg)
 
 Machine learning (ML) has become a powerful tool in medical physics, but its success depends heavily on how well the input data captures the underlying physical processes. A recent talk by Dr. Perumal Mugan illustrates this perfectly – his team developed a model to predict MLC and gantry errors during VMAT delivery, and by incorporating physics‑informed feature engineering they cut residual errors by 30%. This article walks through the entire process, from ML fundamentals to the specific techniques that made the difference.
 
