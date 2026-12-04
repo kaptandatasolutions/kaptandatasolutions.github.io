@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Claude Code Weekly Update Highlights: 3 Versions, 676 Changes, 440 Fixes in 7 Days
+title: Claude Code Weekly Update Highlights - 3 Versions, 676 Changes, 440 Fixes in 7 Days
 subtitle: A Deep Dive into the Latest Improvements for Smarter AI-Assisted Coding
 cover-img: /assets/img/crag_chatbot_local_spc_agent_cover1.png
 thumbnail-img: /assets/img/claude_code_weekly_update_highlights.png
