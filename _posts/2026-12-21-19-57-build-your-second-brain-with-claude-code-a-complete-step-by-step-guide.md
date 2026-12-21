@@ -3,13 +3,13 @@ layout: post
 title: Build Your Second Brain with Claude Code A Complete Step-by-Step Guide  
 subtitle: How I automated 30 hours per week using Context, Connections, Capabilities, and Cadence  
 cover-img: /assets/img/crag_chatbot_local_spc_agent_cover1.png
-thumbnail-img: /assets/img/second_brain_architecture_with_claude_code.png
-share-img: /assets/img/second_brain_architecture_with_claude_code.png
+thumbnail-img: /assets/img/second_brain_architecture_with_claude_code.jpeg
+share-img: /assets/img/second_brain_architecture_with_claude_code.jpeg
 tags: [Claude Code, second brain, AI automation, knowledge management, productivity]  
 author: Kayhan Kaptan - Medical Physics, Quality Control, Data Science and Automation
 ---
 
-[![](/assets/img/second_brain_architecture_with_claude_code.png)](https://www.youtube.com/channel/UCWkX7E-ImVbf0O3ocAW51wg)
+[![](/assets/img/second_brain_architecture_with_claude_code.jpeg)](https://www.youtube.com/channel/UCWkX7E-ImVbf0O3ocAW51wg)
 
 A “second brain” is more than a note‑taking system – it’s a personal AI assistant that remembers, connects, and acts on your behalf. Using Claude Code, I built a second brain that saves me 25‑30 hours every week by automating research, email drafting, content creation, and knowledge maintenance. In this guide, I’ll show you the exact architecture and step‑by‑step process so you can build your own.
 
